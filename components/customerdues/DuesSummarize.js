@@ -200,8 +200,8 @@ const DuesSummarize = ({ message, id, data }) => {
                                                 <tr className="border-b border-gray-200 hover:bg-gray-100" key={item.product_name}>
                                                     <td className="text-center py-1 px-4">{i+1}.</td>
                                                     <td className="text-center py-1 px-4">{item.product_name}</td>
-                                                    <td className="text-center py-1 px-4">{item.qty}</td>
-                                                    <td className="text-center py-1 px-4">{item.price}</td>
+                                                    <td className="text-center py-1 px-4">{(item.qty).toFixed(2)}</td>
+                                                    <td className="text-center py-1 px-4">{(item.price).toFixed(2)}</td>
                                                     <td className="text-end py-1 px-4">{numberWithCommaISO(item.total)}</td>
                                                 </tr>
                                             ))
